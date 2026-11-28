@@ -1,0 +1,41 @@
+name: toko_saya
+description: Aplikasi kasir & pembukuan offline dengan SQLite.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^8.1.2
+  share_plus: ^10.1.4
+  intl: '>=0.19.0 <1.0.0'
+  excel: ^4.0.6
+  supabase_flutter: ^2.5.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#1E293B"
+  image: assets/images/logo.png
+  android: true
+  ios: false
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#1E293B"
+  adaptive_icon_foreground: "assets/images/logo.png"
